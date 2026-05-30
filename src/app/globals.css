@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #ffffff;
+  --patriots-navy: #002244;
+  --patriots-red: #c60c30;
+  --muted: #a6adbb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--patriots-red);
+  color: #ffffff;
+}
+
+.hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.93) 0%, rgba(0, 0, 0, 0.78) 39%, rgba(0, 0, 0, 0.42) 100%),
+    url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Gillette_Stadium_at_night_in_the_rain_November_2025.jpg/2560px-Gillette_Stadium_at_night_in_the_rain_November_2025.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+@media (max-width: 768px) {
+  .hero-bg {
+    background-attachment: scroll;
+    background-position: 62% center;
+  }
+}
+
+.site-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.story-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)),
+    #0a0a0b;
+}
+
+.stadium-credit {
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.x-feed-panel {
+  background:
+    linear-gradient(180deg, rgba(0, 34, 68, 0.55), rgba(0, 0, 0, 0.96)),
+    #000000;
+}
+
+.x-feed-panel iframe {
+  border-radius: 0;
+  max-width: 100% !important;
+}
